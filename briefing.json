@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-10",
+  "postNow": true,
+  "title": "Nightly Briefing  ·  December 10, 2026",
+  "summary": "This is the first nightly briefing. Tonight sets the starting point: from tomorrow on, every number is compared with the night before.",
+  "sections": [
+    {
+      "name": "KHPP Numbers",
+      "value": "**Visits:** 8,118\n**Favorites:** 188\n**Likes:** 85 up, 19 down (82% liked)\n**Playing right now:** 0"
+    },
+    {
+      "name": "Update Tracker",
+      "value": "KHPP was last updated on **November 26, 2026**, which is **14 days** ago."
+    },
+    {
+      "name": "Roblox Changes",
+      "value": "Roblox posted **Important TextChatService Updates** on the DevForum (November 11). KHPP uses in-game chat, so it is worth testing chat in a live server before the next update."
+    },
+    {
+      "name": "Worth a Look",
+      "value": "82% liked is solid for a sim. With 188 favorites on 8,118 visits, about 1 in 43 visitors favorites the game. Watching that ratio after each update is a simple way to see whether an update landed well."
+    }
+  ]
+}
