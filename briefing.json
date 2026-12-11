@@ -1,24 +1,24 @@
 {
-  "id": "2026-12-09",
-  "postNow": true,
+  "id": "2026-12-10",
+  "postNow": false,
   "title": "Nightly Briefing  ·  December 10, 2026",
-  "summary": "This is the first nightly briefing. Tonight is the starting point: from tomorrow on, KHPP's visits are counted for each day.",
+  "summary": "KHPP's numbers could not be loaded from Roblox tonight, so there is no daily count for today. Tomorrow's briefing will compare against the December 9 snapshot.",
   "sections": [
     {
       "name": "KHPP Numbers",
-      "value": "**Visits today:** counting starts tonight, so the first daily count is in tomorrow's briefing.\n**Favorites:** 188\n**Likes:** 85 up, 19 down (82% liked)\n**Playing right now:** 0"
+      "value": "The numbers couldn't be loaded from Roblox tonight, so visits, favorites, likes and player count are not shown. Tomorrow's briefing will show the change since **December 9**."
     },
     {
       "name": "Update Tracker",
-      "value": "KHPP was last updated on **November 26, 2026**, which is **14 days** ago."
+      "value": "KHPP was last updated on **November 26, 2026**, which is **14 days** ago.\nThis date is from the December 9 check, since Roblox couldn't be reached tonight."
     },
     {
       "name": "Roblox Changes",
-      "value": "Roblox posted **Important TextChatService Updates** on the DevForum (November 11). KHPP uses in-game chat, so it is worth testing chat in a live server before the next update."
+      "value": "The DevForum couldn't be checked tonight, so this section will catch up in tomorrow's briefing."
     },
     {
       "name": "Worth a Look",
-      "value": "82% liked is solid for a sim. With 188 favorites on 8,118 visits, about 1 in 43 visitors favorites the game. Watching that ratio after each update is a simple way to see whether an update landed well."
+      "value": "The last update was 14 days ago. If the next one is planned, shipping it within the next week keeps KHPP under the 21-day mark."
     }
   ]
 }
