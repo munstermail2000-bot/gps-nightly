@@ -1,24 +1,24 @@
 {
-  "id": "2026-12-10",
+  "id": "2026-12-12",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 10, 2026",
-  "summary": "KHPP's numbers could not be loaded from Roblox tonight, so there is no daily count for today. Tomorrow's briefing will compare against the December 9 snapshot.",
+  "title": "Nightly Briefing  ·  December 12, 2026",
+  "summary": "KHPP had 3 visits since December 9, with favorites and ratings unchanged and no one playing at check time. The game was updated earlier today.",
   "sections": [
     {
       "name": "KHPP Numbers",
-      "value": "The numbers couldn't be loaded from Roblox tonight, so visits, favorites, likes and player count are not shown. Tomorrow's briefing will show the change since **December 9**."
+      "value": "**Visits since December 9:** 3\n**Favorites:** 188 (+0)\n**Likes:** 85 (+0) up, 19 (+0) down (82% liked)\n**Playing right now:** 0\nLike and dislike counts came from a copy Roblox served from December 10, so they may be slightly behind."
     },
     {
       "name": "Update Tracker",
-      "value": "KHPP was last updated on **November 26, 2026**, which is **14 days** ago.\nThis date is from the December 9 check, since Roblox couldn't be reached tonight."
+      "value": "KHPP was last updated on **December 12, 2026**, which is **0 days** ago."
     },
     {
       "name": "Roblox Changes",
-      "value": "The DevForum couldn't be checked tonight, so this section will catch up in tomorrow's briefing."
+      "value": "Nothing new that affects KHPP's DataStores, HttpService, TextChatService, mod panel or bans.\n**GetProductInfoAsync ProductId sunset:** from January 21, 2027, `MarketplaceService:GetProductInfoAsync()` will stop filling the `ProductId` field for Asset and GamePass lookups. If any KHPP script reads `ProductId` from that call, switch it to the asset or game pass ID before then."
     },
     {
       "name": "Worth a Look",
-      "value": "The last update was 14 days ago. If the next one is planned, shipping it within the next week keeps KHPP under the 21-day mark."
+      "value": "Today's update shipped, but traffic has been about one visit a day since December 9. Announcing the update in the group or on social channels could help bring players back to see what changed."
     }
   ]
 }
