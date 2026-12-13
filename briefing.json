@@ -2,23 +2,23 @@
   "id": "2026-12-12",
   "postNow": false,
   "title": "Nightly Briefing  ·  December 12, 2026",
-  "summary": "KHPP had 3 visits since December 9, with favorites and ratings unchanged and no one playing at check time. The game hasn't had a real update since October, so an update is overdue.",
+  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request didn't go through. The Roblox DevForum couldn't be checked either, so tonight's briefing is limited.",
   "sections": [
     {
       "name": "KHPP Numbers",
-      "value": "**Visits since December 9:** 3\n**Favorites:** 188 (+0)\n**Likes:** 85 (+0) up, 19 (+0) down (82% liked)\n**Playing right now:** 0\nLike and dislike counts came from a copy Roblox served from December 10, so they may be slightly behind."
+      "value": "The numbers couldn't be loaded tonight. No figures are shown and no history entry was saved for tonight."
     },
     {
       "name": "Update Tracker",
-      "value": "KHPP was last updated in **October 2026**, which is at least **42 days** ago.\n**An update is overdue.**\nThe dates Roblox shows for November 26 and December 12 came from automatic right-to-erasure requests, not new versions."
+      "value": "The last update date couldn't be loaded tonight.\nAs of the previous check, KHPP had not had a real content update since **October 2026**.\n**An update is overdue.**"
     },
     {
       "name": "Roblox Changes",
-      "value": "Nothing new that affects KHPP's DataStores, HttpService, TextChatService, mod panel or bans.\n**GetProductInfoAsync ProductId sunset:** from January 21, 2027, `MarketplaceService:GetProductInfoAsync()` will stop filling the `ProductId` field for Asset and GamePass lookups. If any KHPP script reads `ProductId` from that call, switch it to the asset or game pass ID before then."
+      "value": "The DevForum Announcements and Updates couldn't be checked tonight, so any changes from the last 24 hours are not covered here. Earlier reminder: from January 21, 2027, `MarketplaceService:GetProductInfoAsync()` stops filling `ProductId` for Asset and GamePass lookups."
     },
     {
       "name": "Worth a Look",
-      "value": "KHPP has gone more than six weeks without an update, and traffic has been about one visit a day since December 9. Even a small content or bug-fix update would give players a reason to come back. Also make sure tonight's right-to-erasure request has been handled in KHPP's DataStores."
+      "value": "With no fresh numbers tonight, the clearest item is still the update gap: KHPP has gone more than six weeks without a content update. Even a small bug-fix or content update would give players a reason to come back."
     }
   ]
 }
