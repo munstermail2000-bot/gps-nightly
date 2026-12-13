@@ -2,7 +2,7 @@
   "id": "2026-12-12",
   "postNow": false,
   "title": "Nightly Briefing  ·  December 12, 2026",
-  "summary": "KHPP had 3 visits since December 9, with favorites and ratings unchanged and no one playing at check time. There was no new game update; the last one was November 26.",
+  "summary": "KHPP had 3 visits since December 9, with favorites and ratings unchanged and no one playing at check time. The game hasn't had a real update since October, so an update is overdue.",
   "sections": [
     {
       "name": "KHPP Numbers",
@@ -10,7 +10,7 @@
     },
     {
       "name": "Update Tracker",
-      "value": "KHPP was last updated on **November 26, 2026**, which is **16 days** ago.\nRoblox shows a change on December 12, but that came from an automatic Roblox right-to-erasure request, not a new version."
+      "value": "KHPP was last updated in **October 2026**, which is at least **42 days** ago.\n**An update is overdue.**\nThe dates Roblox shows for November 26 and December 12 came from automatic right-to-erasure requests, not new versions."
     },
     {
       "name": "Roblox Changes",
@@ -18,7 +18,7 @@
     },
     {
       "name": "Worth a Look",
-      "value": "It has been 16 days since the last update, and traffic has been about one visit a day since December 9. Shipping the next update within 5 days keeps KHPP under the 21-day mark and gives a reason to bring players back. Also check that tonight's right-to-erasure request has been handled in KHPP's DataStores."
+      "value": "KHPP has gone more than six weeks without an update, and traffic has been about one visit a day since December 9. Even a small content or bug-fix update would give players a reason to come back. Also make sure tonight's right-to-erasure request has been handled in KHPP's DataStores."
     }
   ]
 }
