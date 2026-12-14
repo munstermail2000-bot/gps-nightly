@@ -1,16 +1,16 @@
 {
-  "id": "2026-12-12",
+  "id": "2026-12-13",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 12, 2026",
+  "title": "Nightly Briefing  ·  December 13, 2026",
   "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request didn't go through. The Roblox DevForum couldn't be checked either, so tonight's briefing is limited.",
   "sections": [
     {
       "name": "KHPP Numbers",
-      "value": "The numbers couldn't be loaded tonight. No figures are shown and no history entry was saved for tonight."
+      "value": "The numbers couldn't be loaded tonight. No figures are shown and no history entry was saved for tonight.\nThe last saved numbers (December 12) were **188** favorites and **85** up, **19** down (82% liked)."
     },
     {
       "name": "Update Tracker",
-      "value": "The last update date couldn't be loaded tonight.\nAs of the previous check, KHPP had not had a real content update since **October 2026**.\n**An update is overdue.**"
+      "value": "The last update date couldn't be loaded tonight.\nThe last saved record (December 12) shows Roblox's update timestamp as **December 12, 2026**, which is **1 day** ago. Last night's briefing noted that KHPP's last real content update was in **October 2026**; if that still holds, **an update is overdue.**"
     },
     {
       "name": "Roblox Changes",
@@ -18,7 +18,7 @@
     },
     {
       "name": "Worth a Look",
-      "value": "With no fresh numbers tonight, the clearest item is still the update gap: KHPP has gone more than six weeks without a content update. Even a small bug-fix or content update would give players a reason to come back."
+      "value": "Between December 9 and December 12, KHPP gained only 3 visits and no new favorites or votes. A small content update, announced in the Discord, would be the most direct way to bring players back."
     }
   ]
 }
