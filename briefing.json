@@ -1,24 +1,24 @@
 {
-  "id": "2026-12-13",
+  "id": "2026-12-14",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 13, 2026",
-  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request didn't go through. The Roblox DevForum couldn't be checked either, so tonight's briefing is limited.",
+  "title": "Nightly Briefing  ·  December 14, 2026",
+  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved to run. The DevForum was only partly checked through web search, which turned up one DataStore error report from today.",
   "sections": [
     {
       "name": "KHPP Numbers",
-      "value": "The numbers couldn't be loaded tonight. No figures are shown and no history entry was saved for tonight.\nThe last saved numbers (December 12) were **188** favorites and **85** up, **19** down (82% liked)."
+      "value": "The numbers couldn't be loaded tonight. No figures are shown and no history entry was saved.\nThe last saved numbers (December 12) were **188** favorites and **85** up, **19** down (82% liked)."
     },
     {
       "name": "Update Tracker",
-      "value": "The last update date couldn't be loaded tonight.\nThe last saved record (December 12) shows Roblox's update timestamp as **December 12, 2026**, which is **1 day** ago. Last night's briefing noted that KHPP's last real content update was in **October 2026**; if that still holds, **an update is overdue.**"
+      "value": "The last update date couldn't be loaded tonight.\nThe last saved record (December 12) shows Roblox's update timestamp as **December 12, 2026**, which is **2 days** ago. An earlier briefing noted that KHPP's last real content update was in **October 2026**; if that still holds, **an update is overdue.**"
     },
     {
       "name": "Roblox Changes",
-      "value": "The DevForum Announcements and Updates couldn't be checked tonight, so any changes from the last 24 hours are not covered here. Earlier reminder: from January 21, 2027, `MarketplaceService:GetProductInfoAsync()` stops filling `ProductId` for Asset and GamePass lookups."
+      "value": "The Announcements and Updates pages couldn't be opened tonight, so new posts from the last 24 hours may be missing here. Web search titles showed:\n- **DataStores:** a developer [reported a burst of AccessForbidden errors](https://devforum.roblox.com/t/sudden-burst-of-datastoreservice-accessforbidden-errors-on-live-game-servers-69k-requests-in-1-hour-dec-14-2300-utc/5032773) on live servers on December 14, 23:00-00:00 UTC. This is a user report, not a confirmed outage. Check KHPP's error logs for that hour.\n- **TextChatService (earlier post):** Roblox has an announcement on [important updates and how to test them](https://devforum.roblox.com/t/important-textchatservice-updates-how-to-test-and-what%E2%80%99s-next/4948433). Read it if KHPP's chat hasn't been tested against it."
     },
     {
       "name": "Worth a Look",
-      "value": "Between December 9 and December 12, KHPP gained only 3 visits and no new favorites or votes. A small content update, announced in the Discord, would be the most direct way to bring players back."
+      "value": "The last successful count was December 12, so the next one will cover several days at once. Until then, the most useful check is whether KHPP's player data saved correctly this evening, given the DataStore error report above."
     }
   ]
 }
