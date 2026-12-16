@@ -1,24 +1,24 @@
 {
-  "id": "2026-12-14",
+  "id": "2026-12-15",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 14, 2026",
-  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved to run. The DevForum was only partly checked through web search, which turned up one DataStore error report from today.",
+  "title": "Nightly Briefing  ·  December 15, 2026",
+  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved to run, so there is no visit count for today. Roblox news could only be checked through web search titles.",
   "sections": [
     {
       "name": "KHPP Numbers",
-      "value": "The numbers couldn't be loaded tonight. No figures are shown and no history entry was saved.\nThe last saved numbers (December 12) were **188** favorites and **85** up, **19** down (82% liked)."
+      "value": "The numbers couldn't be loaded tonight. No history entry was saved.\nThe last saved numbers (December 12) were **188** favorites and **85** up, **19** down (82% liked)."
     },
     {
       "name": "Update Tracker",
-      "value": "The last update date couldn't be loaded tonight.\nThe last saved record (December 12) shows Roblox's update timestamp as **December 12, 2026**, which is **2 days** ago. An earlier briefing noted that KHPP's last real content update was in **October 2026**; if that still holds, **an update is overdue.**"
+      "value": "The last update date couldn't be loaded tonight.\nAs of the December 12 check, KHPP's last real update was in **October 2026**, which is at least **45 days** ago. Unless an update has shipped since then, **an update is overdue.**"
     },
     {
       "name": "Roblox Changes",
-      "value": "The Announcements and Updates pages couldn't be opened tonight, so new posts from the last 24 hours may be missing here. Web search titles showed:\n- **DataStores:** a developer [reported a burst of AccessForbidden errors](https://devforum.roblox.com/t/sudden-burst-of-datastoreservice-accessforbidden-errors-on-live-game-servers-69k-requests-in-1-hour-dec-14-2300-utc/5032773) on live servers on December 14, 23:00-00:00 UTC. This is a user report, not a confirmed outage. Check KHPP's error logs for that hour.\n- **TextChatService (earlier post):** Roblox has an announcement on [important updates and how to test them](https://devforum.roblox.com/t/important-textchatservice-updates-how-to-test-and-what%E2%80%99s-next/4948433). Read it if KHPP's chat hasn't been tested against it."
+      "value": "The Announcements and Updates pages couldn't be opened tonight, so posts from the last 24 hours could not be confirmed and some may be missing. Web search showed these titles, with dates not verified:\n- **TextChatService:** developers are [reporting games taken down over the TextChatService API](https://devforum.roblox.com/t/roblox-games-being-taken-down-by-textchatserviceapi/5022552). These are user reports. Check that all KHPP chat, including any staff panel messaging, goes through TextChatService.\n- **Testing guidance (earlier post):** Roblox's announcement on [TextChatService updates and how to test](https://devforum.roblox.com/t/important-textchatservice-updates-how-to-test-and-what%E2%80%99s-next/4948433)."
     },
     {
       "name": "Worth a Look",
-      "value": "The last successful count was December 12, so the next one will cover several days at once. Until then, the most useful check is whether KHPP's player data saved correctly this evening, given the DataStore error report above."
+      "value": "KHPP gained only 3 visits between December 9 and December 12, the last two saved counts. With traffic that low, a small update would give past players a reason to return. The next successful count will cover every day since December 12."
     }
   ]
 }
