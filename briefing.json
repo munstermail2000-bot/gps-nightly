@@ -2,7 +2,7 @@
   "id": "2026-12-16",
   "postNow": false,
   "title": "Nightly Briefing  ·  December 16, 2026",
-  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved to run, so there is no visit count for today. Roblox news could only be checked through web search titles.",
+  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved to run, so there is no visit count for today. One Roblox announcement from today was confirmed, and it needs no action.",
   "sections": [
     {
       "name": "KHPP Numbers",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Roblox Changes",
-      "value": "The Announcements and Updates pages couldn't be opened tonight, so posts from the last 24 hours could not be confirmed and some may be missing. Web search showed these announcement titles, with dates not verified:\n- **Studio:** [Flag Editor Now Available in Studio](https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650). Only the title was seen. Read the post to see whether it is useful for KHPP.\n- **TextChatService (earlier post):** [Important updates, how to test and what's next](https://devforum.roblox.com/t/important-textchatservice-updates-how-to-test-and-what%E2%80%99s-next/4948433). Read it if KHPP's chat and staff panel haven't been tested against it."
+      "value": "The current Announcements and Updates lists couldn't be loaded tonight, so other posts from the last 24 hours may be missing. One post from today was confirmed:\n- **Studio:** the [Flag Editor is now built into Studio](https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650), for viewing and overriding Fast Flags. It is optional and off by default. No action is needed for KHPP, and Roblox advises against changing flags you don't understand.\n\n**TextChatService (earlier post):** [Important updates, how to test and what's next](https://devforum.roblox.com/t/important-textchatservice-updates-how-to-test-and-what%E2%80%99s-next/4948433). Read it if KHPP's chat and staff panel haven't been tested against it."
     },
     {
       "name": "Worth a Look",
