@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-16",
+  "id": "2026-12-17",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 16, 2026",
-  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved to run, so there is no visit count for today. One Roblox announcement from today was confirmed, and it needs no action.",
+  "title": "Nightly Briefing  ·  December 17, 2026",
+  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved in time, so there is no visit count for today. No new Roblox announcements affecting KHPP were confirmed in the last 24 hours.",
   "sections": [
     {
       "name": "KHPP Numbers",
@@ -10,15 +10,15 @@
     },
     {
       "name": "Update Tracker",
-      "value": "The last update date couldn't be loaded tonight.\nAs of the December 12 check, KHPP's last real update was in **October 2026**, which is at least **46 days** ago. Unless an update has shipped since then, **an update is overdue.**"
+      "value": "The last update date couldn't be loaded tonight.\nThe last saved check (December 12) recorded an update date of **December 12, 2026**. This will be confirmed once the numbers load again."
     },
     {
       "name": "Roblox Changes",
-      "value": "The current Announcements and Updates lists couldn't be loaded tonight, so other posts from the last 24 hours may be missing. One post from today was confirmed:\n- **Studio:** the [Flag Editor is now built into Studio](https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650), for viewing and overriding Fast Flags. It is optional and off by default. No action is needed for KHPP, and Roblox advises against changing flags you don't understand.\n\n**TextChatService (earlier post):** [Important updates, how to test and what's next](https://devforum.roblox.com/t/important-textchatservice-updates-how-to-test-and-what%E2%80%99s-next/4948433). Read it if KHPP's chat and staff panel haven't been tested against it."
+      "value": "Nothing new that affects KHPP was confirmed. The current Announcements and Updates lists couldn't be loaded tonight, so posts from the last 24 hours may be missing.\nThe most recent confirmed post, the [Flag Editor in Studio](https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650), was covered last night. It is Studio-only and needs no action."
     },
     {
       "name": "Worth a Look",
-      "value": "The last saved count is now 4 days old, and it showed only 3 visits between December 9 and December 12. Until automatic counts work again, KHPP's current visits and favorites can be checked on its Roblox page or in Creator Hub."
+      "value": "The numbers have now failed to load for two nights in a row, and the last saved count is 5 days old. Checking KHPP's visits and favorites in Creator Hub would fill the gap until automatic counts work again."
     }
   ]
 }
