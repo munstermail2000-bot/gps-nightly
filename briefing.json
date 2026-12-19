@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-17",
+  "id": "2026-12-18",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 17, 2026",
-  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved in time, so there is no visit count for today. No new Roblox announcements affecting KHPP were confirmed in the last 24 hours.",
+  "title": "Nightly Briefing  ·  December 18, 2026",
+  "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved in time, so there is no visit count for today. The DevForum couldn't be checked either, so no Roblox changes are confirmed.",
   "sections": [
     {
       "name": "KHPP Numbers",
@@ -10,15 +10,15 @@
     },
     {
       "name": "Update Tracker",
-      "value": "The last update date couldn't be loaded tonight.\nThe last saved check (December 12) recorded an update date of **December 12, 2026**. This will be confirmed once the numbers load again."
+      "value": "The last update date couldn't be loaded tonight.\nThe last saved check (December 12) recorded an update date of **December 12, 2026**, which would be **6 days** ago. This will be confirmed once the numbers load again."
     },
     {
       "name": "Roblox Changes",
-      "value": "Nothing new that affects KHPP was confirmed. The current Announcements and Updates lists couldn't be loaded tonight, so posts from the last 24 hours may be missing.\nThe most recent confirmed post, the [Flag Editor in Studio](https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650), was covered last night. It is Studio-only and needs no action."
+      "value": "The Announcements and Updates lists couldn't be loaded tonight, so posts from the last 24 hours were not checked. Nothing new that affects KHPP is confirmed, but something may have been missed."
     },
     {
       "name": "Worth a Look",
-      "value": "The numbers have now failed to load for two nights in a row, and the last saved count is 5 days old. Checking KHPP's visits and favorites in Creator Hub would fill the gap until automatic counts work again."
+      "value": "The numbers have now failed to load for three nights in a row, and the last saved count is 6 days old. Approving the pending web access requests for games.roblox.com and devforum.roblox.com would let automatic counts resume; until then, Creator Hub shows KHPP's visits and favorites."
     }
   ]
 }
