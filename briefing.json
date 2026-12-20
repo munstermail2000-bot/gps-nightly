@@ -1,24 +1,24 @@
 {
-  "id": "2026-12-18",
+  "id": "2026-12-19",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 18, 2026",
+  "title": "Nightly Briefing  ·  December 19, 2026",
   "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved in time, so there is no visit count for today. The DevForum couldn't be checked either, so no Roblox changes are confirmed.",
   "sections": [
     {
       "name": "KHPP Numbers",
-      "value": "The numbers couldn't be loaded tonight. No history entry was saved.\nThe last saved numbers (December 12) were **188** favorites and **85** up, **19** down (82% liked)."
+      "value": "The numbers couldn't be loaded tonight. The last saved numbers are from **December 12, 2026**, and the next successful check will show the change since then."
     },
     {
       "name": "Update Tracker",
-      "value": "The last update date couldn't be loaded tonight.\nThe last saved check (December 12) recorded an update date of **December 12, 2026**, which would be **6 days** ago. This will be confirmed once the numbers load again."
+      "value": "As of the last successful check (December 12, 2026), KHPP was last updated on **December 12, 2026**, which is **7 days** ago. This couldn't be re-checked tonight, so a newer update may not be reflected."
     },
     {
       "name": "Roblox Changes",
-      "value": "The Announcements and Updates lists couldn't be loaded tonight, so posts from the last 24 hours were not checked. Nothing new that affects KHPP is confirmed, but something may have been missed."
+      "value": "The DevForum Announcements and Updates couldn't be checked tonight, so no changes are confirmed. Worth a manual look for anything touching DataStores, HttpService, TextChatService or the ban APIs."
     },
     {
       "name": "Worth a Look",
-      "value": "The numbers have now failed to load for three nights in a row, and the last saved count is 6 days old. Approving the pending web access requests for games.roblox.com and devforum.roblox.com would let automatic counts resume; until then, Creator Hub shows KHPP's visits and favorites."
+      "value": "This is the second night in a row the Roblox data didn't load because the fetch request wasn't approved in time. Allowing games.roblox.com and devforum.roblox.com for this scheduled task would let the briefing run without that approval step."
     }
   ]
 }
