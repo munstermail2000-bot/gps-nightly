@@ -1,7 +1,7 @@
 {
-  "id": "2026-12-20",
+  "id": "2026-12-21",
   "postNow": false,
-  "title": "Nightly Briefing  ·  December 20, 2026",
+  "title": "Nightly Briefing  ·  December 21, 2026",
   "summary": "KHPP's numbers couldn't be loaded tonight because the Roblox data request wasn't approved in time, so there is no visit count for today. The DevForum couldn't be checked either, so no Roblox changes are confirmed.",
   "sections": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "name": "Update Tracker",
-      "value": "As of the last successful check (December 12, 2026), KHPP was last updated on **December 12, 2026**, which is **8 days** ago. This couldn't be re-checked tonight, so a newer update may not be reflected."
+      "value": "As of the last successful check (December 12, 2026), KHPP was last updated on **December 12, 2026**, which is **9 days** ago. This couldn't be re-checked tonight, so a newer update may not be reflected."
     },
     {
       "name": "Roblox Changes",
@@ -18,7 +18,7 @@
     },
     {
       "name": "Worth a Look",
-      "value": "This is the third night in a row the Roblox data didn't load because the fetch request wasn't approved in time. Allowing games.roblox.com and devforum.roblox.com for this scheduled task would let the briefing run without that approval step."
+      "value": "This is the fourth night in a row the Roblox data didn't load because the fetch request wasn't approved in time. Allowing games.roblox.com and devforum.roblox.com for this scheduled task would let the briefing run without that approval step."
     }
   ]
 }
